@@ -1,0 +1,55 @@
+name: Bug report
+description: Something does not work as it should.
+labels: [bug]
+body:
+  - type: input
+    id: firmware
+    attributes:
+      label: PS5 firmware version
+      placeholder: "14.42"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Prospero Manager version
+      description: Shown under the name in the sidebar.
+      placeholder: v1.2.2
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Where you opened Prospero Manager
+      placeholder: PS5 browser, Chrome on Windows, iPhone
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Press ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Copy from the Logs page, or from /data/ProsperoMgr/prosperomgr.log. Remove personal data first.
+      render: text
+    validations:
+      required: true

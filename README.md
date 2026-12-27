@@ -537,11 +537,7 @@ Output:
 build/ProsperoMgr.elf
 ```
 
-To send the ELF to your PS5:
-
-```sh
-python3 source/tools/send_payload.py --host <ps5-ip>
-```
+Send it to your PS5 with your ELF loader.
 
 Useful build options:
 

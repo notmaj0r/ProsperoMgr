@@ -2,7 +2,20 @@
 
 Versions older than the current release are collapsed below — click a version to expand it.
 
-## v1.2.1
+## v1.2.2
+
+### Added
+- **Firmware support up to 14.42:** adds 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42.
+- **Supporters:** new names in the support panel.
+
+### Changed
+- **SDK:** rebuilt with the latest ps5-payload-sdk.
+- **PKG install helper** (`prospero-pkgd`) rebuilt with the same SDK, so PKG install covers firmware up to 14.42.
+- **Bundled payloads** rebuilt with the same SDK: `ftpsrv` v0.23 and `klogsrv` v0.9. **Download decrypted**, which uses `ftpsrv`, covers the same firmwares.
+
+<details>
+<summary><b>v1.2.1</b></summary>
+
 
 ### Added
 - **Apps:** Prospero Manager's own tile is listed in the Apps tab.
@@ -34,6 +47,8 @@ Versions older than the current release are collapsed below — click a version 
 - **Home, Payloads running** counts every running payload, including those started by Payload Manager or another loader. It used to count only library files whose name matched the process exactly, so versioned files such as `websrv_v0.34.elf` were missed.
 - **The Copy to / Move to picker** said "select the package to install" under its title; it now asks for the destination folder.
 - **Payload Manager payloads in `.bin` format** (etaHEN, for example) were not listed. Subfolders now accept `.elf`, `.bin` and `.self`, like the Payloads directory itself.
+
+</details>
 
 <details>
 <summary><b>v1.2</b></summary>
