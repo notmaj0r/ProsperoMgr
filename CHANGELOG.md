@@ -7,6 +7,7 @@ Versions older than the current release are collapsed below — click a version 
 ### Added
 - **Firmware support up to 14.42:** adds 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42.
 - **Supporters:** new names in the support panel.
+- **Updates:** Payload Manager can add Prospero Manager as a source, using `https://github.com/notmaj0r/ProsperoMgr/releases/latest/download/repo.json`. by @ps-f
 
 ### Changed
 - **SDK:** rebuilt with the latest ps5-payload-sdk.
